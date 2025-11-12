@@ -1,0 +1,37 @@
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <data>
+        <variable
+            name="task"
+            type="com.hfad.tasks.Task" />
+    </data>
+    <androidx.cardview.widget.CardView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        app:cardElevation="4dp"
+        app:cardCornerRadius="4dp" >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/task_name"
+                android:textSize="16sp"
+                android:padding="8dp"
+                android:text="@{task.taskName}"/>
+            <CheckBox
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/task_done"
+                android:checked="@{task.taskDone}"
+                android:textSize="16sp"
+                android:padding="8dp">
+
+            </CheckBox></LinearLayout>
+    </androidx.cardview.widget.CardView>
+</layout>
